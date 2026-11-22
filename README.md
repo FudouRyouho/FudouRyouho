@@ -34,6 +34,8 @@ Un widget de monitoreo de hardware con Rainmeter, HTML, CSS y JavaScript. Fue mi
 
 Mi caja de herramientas habitual. Principalmente frontend, con algo de Docker cuando el proyecto lo pide.
 
+<img src="https://github.com/FudouRyouho/FudouRyouho/blob/1ab3fbe0169c77b821cd155b9102a835672a3d8f/assets/Suzuki_Portrait.webp" width="320" alt="mona china" width="50%" align="right"/>
+
 | Tecnología |
 | --- |
 | <img src="https://cdn.simpleicons.org/typescript" width="24" align="center" /> TypeScript |
@@ -48,11 +50,11 @@ Mi caja de herramientas habitual. Principalmente frontend, con algo de Docker cu
 | <img src="https://cdn.simpleicons.org/claudecode" width="24" align="center" /> Claude Code |
 | <img src="https://cdn.simpleicons.org/lucide" width="24" align="center" /> Lucide |
 
-<img src="https://github.com/FudouRyouho/FudouRyouho/blob/1ab3fbe0169c77b821cd155b9102a835672a3d8f/assets/Suzuki_Portrait.webp" width="320" alt="mona china" width="50%" align="right"/>
-
 ## Lo que estoy explorando
 
 Cosas con las que ya tuve contacto real y sigo aprendiendo sobre la marcha.
+
+<img src="https://github.com/FudouRyouho/FudouRyouho/blob/1ab3fbe0169c77b821cd155b9102a835672a3d8f/assets/gif.gif" width="320" alt="mona china" width="50%" align="right"/>
 
 | Tecnología |
 | --- |
@@ -68,11 +70,11 @@ Cosas con las que ya tuve contacto real y sigo aprendiendo sobre la marcha.
 | <img src="https://cdn.simpleicons.org/sqlite" width="24" align="center" /> SQLite |
 | <img src="https://cdn.simpleicons.org/dbeaver" width="24" align="center" /> DBeaver |
 
-<img src="https://github.com/FudouRyouho/FudouRyouho/blob/1ab3fbe0169c77b821cd155b9102a835672a3d8f/assets/gif.gif" width="320" alt="mona china" width="50%" align="right"/>
-
 ## Cosas que me interesa probar
 
 Herramientas y entornos que me dan curiosidad. No es un roadmap ni una promesa de aprender todo esto mañana.
+
+<img src="https://github.com/FudouRyouho/FudouRyouho/blob/1ab3fbe0169c77b821cd155b9102a835672a3d8f/assets/frieren-cry.gif" width="320" alt="Mona china" width="50%" align="right"/>
 
 | Tecnología |
 | --- |
@@ -84,5 +86,3 @@ Herramientas y entornos que me dan curiosidad. No es un roadmap ni una promesa d
 | <img src="https://cdn.simpleicons.org/sass" width="24" align="center" /> SCSS |
 | <img src="https://cdn.simpleicons.org/supabase" width="24" align="center" /> Supabase |
 | <img src="https://cdn.simpleicons.org/opencode/000000/FFFFFF" width="24" align="center" /> OpenCode |
-
-<img src="https://github.com/FudouRyouho/FudouRyouho/blob/1ab3fbe0169c77b821cd155b9102a835672a3d8f/assets/frieren-cry.gif" width="320" alt="Mona china" width="50%" align="right"/>
