@@ -22,7 +22,7 @@ Un dashboard para mi homelab, inspirado en Homarr y adaptado a mis necesidades. 
 
 Nació porque necesitaba convertir modelos 3D en imágenes para una wiki de MU Online. Terminó siendo una herramienta para generar PNG y GIF a partir de archivos OBJ/MTL. Ahora la estoy refactorizando hacia una v1, con un nuevo diseño.
 
-### [OmniFrame](https://github.com/FudouRyouho/OmniFrame) · Pausado
+### [OmniFrame](https://github.com/FudouRyouho/OmniFrame) · En reestructuración
 
 Un builder y simulador de combate para Warframe. Una de las cosas que más disfruté fue llevar la experiencia visual del juego a una interfaz web. El alcance creció bastante más de lo previsto; por ahora está en pausa.
 
