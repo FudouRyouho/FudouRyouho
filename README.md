@@ -30,6 +30,14 @@ Un builder y simulador de combate para Warframe. Una de las cosas que más disfr
 
 Un widget de monitoreo de hardware con Rainmeter, HTML, CSS y JavaScript. Fue mi primer proyecto con JavaScript vanilla y me llevó a investigar cómo actualizar gráficos SVG y manejar el consumo de memoria. Lo estoy documentando para mostrar lo que construí y aprendí, sin convertirlo en otra reescritura pendiente.
 
+### [Rainmeter WebView Plugin](https://github.com/FudouRyouho/PluginWebView) · En
+ mantenimiento
+
+   Un fork del plugin de [khanhas](https://github.com/khanhas/PluginWebView)
+   para crear widgets de Rainmeter con tecnologías web. Estoy trabajando en
+   su estabilidad y mantenimiento; de paso, me está dando la oportunidad de
+   meterme con C++ y el funcionamiento interno de Rainmeter.
+
 ## Lo que uso habitualmente
 
 Mi caja de herramientas habitual. Principalmente frontend, con algo de Docker cuando el proyecto lo pide.
